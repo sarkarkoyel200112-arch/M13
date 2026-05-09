@@ -7,7 +7,7 @@ public class DemoTest {
 	@Test(groups="smoke")
 	public void demo()
 	{
-		System.out.println("Apple");
+		System.out.println("Mango");
 	}
 
 }
