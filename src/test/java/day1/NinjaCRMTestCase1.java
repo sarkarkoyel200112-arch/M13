@@ -1,0 +1,25 @@
+package day1;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class NinjaCRMTestCase1 {
+
+	public static void main(String[] args) throws Exception {
+		// TODO Auto-generated method stub
+		WebDriver driver = new ChromeDriver();
+		driver.manage().window().maximize();
+		
+		driver.get("http://49.249.28.218:8098/");
+		
+		Thread.sleep(1000);
+		
+		driver.findElement(By.id("username")).sendKeys("rmgyantra");
+		driver.findElement(By.id("inputPassword")).sendKeys("rmgy@9999");
+		
+		driver.findElement(By.xpath("//button[text()='Sign In']")).click();
+
+	}
+
+}
